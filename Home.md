@@ -1,4 +1,4 @@
-<sub>The official PDF version of this report is available</sub>
+<sub><sup>The official PDF version of this report is available</sup></sub>
 [here](files/FinalProjectReport.pdf "Final Project Report PDF").
 
 <br>
