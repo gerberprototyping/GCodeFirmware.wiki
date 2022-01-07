@@ -1,4 +1,4 @@
-The official PDF version of this report is available [here](/files/FinalProjectReport.pdf "Final Project Report PDF").
+The official PDF version of this report is available [here](files/FinalProjectReport.pdf "Final Project Report PDF").
 
 <br>
 
