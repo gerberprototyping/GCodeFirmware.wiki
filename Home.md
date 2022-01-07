@@ -1,6 +1,6 @@
 11/10/2021
 
-# **Project Proposal**
+# **Proposal**
 
 Andrew Gerber and Erik Neilson
 
