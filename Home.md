@@ -1,5 +1,6 @@
-<sub><sup>The official PDF version of this report is available</sup></sub>
-[here](files/FinalProjectReport.pdf "Final Project Report PDF").
+<sub>The official PDF version of this report is available
+<a target="_blank" href="https://github.com/gerberprototyping/GCodeFirmware/wiki/files/FinalProjectReport.pdf">here</a>.
+</sub>
 
 <br>
 
@@ -91,7 +92,7 @@ ______
 
 <br>
 
-![Firmware Design Diagram](/images/FirmwareDesignDiagram.png)
+[[/images/FirmwareDesignDiagram.png|Firmware Design Diagram]]
 
 <br><br>
 
@@ -103,12 +104,12 @@ This appendix contains mechanical design drawings used in the initial phases of 
 
 <br>
 
-![Y-Axis Design](/images/Y-AxisDesign.png)
+[[/images/Y-AxisDesign.png|Y-Axis Design]]
 
 <br>
 
-![XZ Carriage Design](/images/XZ_CarriageDesign.png)
+[[/images/XZ_CarriageDesign.png|XZ Carriage Design]]
 
 <br>
 
-![X-Zxis Mounting System](/images/X-AxisMountingSystem.png)
+[[/images/X-AxisMountingSystem.png|X-Axis Mounting System]]
