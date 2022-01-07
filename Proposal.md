@@ -1,7 +1,5 @@
 11/10/2021
 
-# **Proposal**
-
 Andrew Gerber and Erik Neilson
 
 <br><br>
